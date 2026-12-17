@@ -2,109 +2,93 @@ let respecConfig = {
   useLogo: true,
   useLabel: true,
 
-  // TODO: title is verplicht! Neem hieronder de titel van het document op
-  title: "Geonovum template voor ReSpec",
-  //-- specStatus is verplicht! (activeer 1 van de volgende)
-  specStatus: "wv",                 // Werkversie
-  //specStatus: "cv",               // Consultatieversie
-  //specStatus: "vv",               // Versie ter vaststelling
-  //specStatus: "def",              // Vastgestelde versie
-  //specStatus: "ld",               // Levend document
-
-  //-- specType is verplicht!
-  //specType: "NO",                 // Norm
-  //specType: "ST",                 // Standaard
-  //specType: "IM",                 // Informatie Model
-  //specType: "PR",                 // Praktijkrichtlijn
-  specType: "HR",                   // HandReiking
-  //specType: "WA",                 // Werkafspraak
-  //specType: "BD",                 // Beheer Documentatie
-  //specType: "AL",                 // Algemeen document
-  //specType: "BP",                 // Best Practice
-
-  //-- pubDomain is verplicht! (komt in de URL)
-  //-- zie: https://geonovum.github.io/handleiding-tooling/ReSpec/#pubdomain
-  //-- TODO: vul pubDomain in
-  pubDomain: "3dbv",
-
-  //-- license: voor de geldende gebruiksvoorwaarden. Default is cc-by.
-  //license: "cc-by-nd",            // bronvermelding, geen afgeleide werken (default)
-  //license: "cc0",                 // Public Domain Dedication
+  title: "API Batching module",
+  specStatus: "def",                // Vastgestelde versie
+  specType: "st",                   // Standaard
+  pubDomain: "api",
   license: "cc-by",                 // Attribution, met bronvermelding
 
-  //-- TODO shortName is verplicht! (komt in de URL: kies logische afkorting)
   //-- Regel: shortName mag geen hoofdletters bevatten.
-  shortName: "nl-respec-template",
-  
-  //edDraftURI = De URI van de draft version. Deze wordt automatisch afgeleid van de github URI; maar kan hier overschreven worden. 
-	//edDraftURI: ["https://geonovum.github.io", "/", "shortName"],
+  shortName: "api-strategie-mod-batching",
+  edDraftURI: "https://geonovum.github.io/kp-apis-ADR-batching/",
 
-  //-- publishDate is verplicht. Als je werkversie gekozen hebt  dan pakt Respec
-  //-- de pushdate maar de publishDate is nog steeds verplicht.
-  publishDate: "2026-02-09",
-  
-  //-- publishVersion is verplicht. Hij mag wel leeg zijn [], maar niet de lege string zijn "".
+  //-- Zet deze datum gelijk aan de dag waarop de release wordt gemaakt.
+  publishDate: "2026-12-17",
   publishVersion: [],
- 
-  //-- Voor dit blok geldt: alleen als er eerdere versies zijn en altijd beide aan/uit! 
-  //previousPublishDate: "2014-05-01",
-  //previousMaturity: "CV",
 
-  //-- Deze gebruiken we niet binnen Geonovum
-  //prevVersion: "0.0.1",
+  //-- De consultatieversie is gepubliceerd vanuit Geonovum/KP-APIs, met hoofdletters
+  //-- in de shortName. ReSpec zet afgeleide URL's om naar kleine letters; daarom staat
+  //-- de URL hier voluit.
+  previousPublishDate: "2026-03-11",
+  previousMaturity: "cv",
+  prevVersion: "https://docs.geostandaarden.nl/api/cv-st-API-Strategie-mod-batching-20260311/",
 
-  //-- TODO: de namen van de Editor(s) / Redacteur(en)
-  //-- vul in: per Editor: name:, company:, companyURL:
+  nl_organisationName: "Kennisplatform API's",
+
+  //-- Besluit stuurgroep Kennisplatform API's, 4 september 2026:
+  //-- vastgesteld (stabiel, niet normatief).
+  sotdText: {
+    en: {
+      sotd: "Status of this document",
+      def: `This is the definitive version of this document, adopted by the steering group of the Kennisplatform API's on 4 September 2026. The steering group considers this module to be stable. The module does not (yet) have a normative status.`,
+    },
+  },
+
+  //-- Zelfde aanduidingen als in de eerdere publicaties van het Kennisplatform API's.
+  localizationStrings: {
+    en: {
+      def: "Definitive version",
+      cv: "Candidate version",
+      st: "Standard",
+    },
+  },
+
   editors:
     [
       {
-        name: "voornaam achternaam",
+        name: "Joost Farla",
         company: "Geonovum",
         companyURL: "https://www.geonovum.nl",
-      }
+      },
     ],
 
-  //-- de namen van de auteur(s) 
-  //-- vul in: per auteur: name:, company:, companyURL: 
   authors:
     [
       {
-        name: "voornaam achternaam",
+        name: "Joost Farla",
         company: "Geonovum",
         companyURL: "https://www.geonovum.nl",
-      }
+      },
+      {
+        name: "Frank Terpstra",
+        company: "Geonovum",
+        companyURL: "https://www.geonovum.nl",
+      },
+      {
+        name: "Martin van der Plas",
+        company: "Logius",
+        companyURL: "https://www.logius.nl",
+      },
+      {
+        name: "Peter Haasnoot",
+        company: "Logius",
+        companyURL: "https://www.logius.nl",
+      },
+      {
+        name: "Pano Maria",
+        company: "Skemu",
+        companyURL: "https://skemu.com",
+      },
     ],
 
-  // TODO: Vul de github URL in.
-  // neem hier de URL van de github repository op waar het respec document in staat
-  // dit zorgt voor het 'Doe mee:' onderdeel in het voorblad van de publicatie.
-  github: "https://github.com/Geonovum/NL-ReSpec-template",
+  github: "https://github.com/Geonovum/kp-apis-ADR-batching",
 
-  // Create PDF and link to file in header (optional):
-  // TODO: Change the filename as preferred.
-  //alternateFormats: [
-  //    {
-  //        label: "pdf",
-  //        uri: "static/template.pdf",
-  //    },
-  //],
-
-  //
-  // Lokale lijst voor bibliografie
-  // - Kijk eerst naar de beschikbare www.specref.org .
-  // - Kijk daarna in de organisatieconfig op: https://tools.geostandaarden.nl/specref/
-  // - Voeg dan pas hieronder toe.
-  // - Zie handleiding: https://geonovum.github.io/handleiding-tooling/ReSpec/ReSpec-onderdelen/#bibliografie
-  //
-  localBiblio: 
-  {
-    MIM12: {
-      id: "MIM12",
-      title: "MIM - Metamodel Informatie Modellering (Versie 1.2)",
-      href: "https://docs.geostandaarden.nl/mim/def-st-mim-20240613/",
-      status: "Definitief",
-      publisher: "Geonovum",
-      date: "2024-06-13"
-    }
-  }
+  localBiblio: {
+    "OData JSON Format": {
+      href: "https://docs.oasis-open.org/odata/odata-json-format/v4.01/odata-json-format-v4.01.html",
+      title: "OData JSON Format Version 4.01",
+      authors: ["OASIS"],
+      date: "11 May 2020",
+    },
+  },
 };
