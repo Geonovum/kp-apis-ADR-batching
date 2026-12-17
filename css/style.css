@@ -1,0 +1,26 @@
+/* Documentspecifieke stijlen; overgenomen uit media/respec/style.css van Geonovum/KP-APIs. */
+
+/* Lijstweergave summary */
+#summary ul {
+  padding: 0.5em;
+  list-style: none;
+  background-color: #fcfaee;
+  column-count: 2;
+  column-gap: 1em;
+}
+
+#summary a {
+  color: #034575;
+}
+
+/* Design rule block */
+.rule {
+  margin: 1em 0;
+  padding: 1em 2em;
+  border-left: 0.5em solid #8ccbf2;
+  background: rgb(241, 246, 253);
+}
+
+.rulelab {
+  color: #005a9c;
+}
